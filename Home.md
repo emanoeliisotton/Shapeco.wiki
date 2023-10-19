@@ -1,6 +1,5 @@
 # SHAPECÓ - Sistema de dietas e treinos.
 
-Roteiro para especificação de requisitos.
 
 # Nome dos desenvolvedores:
 
@@ -14,11 +13,12 @@ Roteiro para especificação de requisitos.
 
 
 # Introdução:
+
 ## Resumo do Projeto - Descrição textual:
-INSERIR NESTE PONTO A DESCRIÇÃO TEXTUAL QUE FOI FEITA NA AULA DO DIA 05/10/2023.
-O objetivo deste roteiro é descrever as etapas necessárias para elicitação de requisitos (EL), em
-um projeto de desenvolvimento de software. Ao final da disciplina, a equipe pode avaliar a
-viabilidade de projeto de software.
+
+O usuário irá baixar o aplicativo SHAPECO e irá fazer seu cadastro no mesmo, irá preencher seus dados básicos pessoais e escolher se deseja gerar uma dieta e/ou treino, ao selecionar tais opções, podendo escolher as duas, o usuário irá dentro de um formulário informar seus dados fisiológicos, específicos para cada opção e a partir de tais informações o aplicativo irá gerar a dieta e/ou treino. 
+O aplicativo em conjunto com profissionais de educação física e nutrição terá parâmetros pré-estabelecidos que irão identificar o que é necessário para cada usuário de acordo com o que o mesmo preencheu nos seus dados.
+Caso o usuário queira algo mais personalizado, o aplicativo irá possuir uma lista de contatos de profissionais localizado em sua região, vinculada ao sistema, para o mesmo considerar a contratação de profissionais especializados na área e receber uma melhor orientação.
 
 ## Plataforma de desenvolvimento
 Hardware e software necessários para o desenvolvimento do projeto.

@@ -4,10 +4,13 @@ Roteiro para especificação de requisitos.
 
 # Nome dos desenvolvedores:
 
-- Camile F. Piassa
-- Emanoeli T. Isotton
-- João Vitor Guerguen
-- Jorge Gabriel S. Lima
+ Camile F. Piassa
+
+ Emanoeli T. Isotton
+
+ João Vitor Guerguen
+
+ Jorge Gabriel S. Lima
 
 
 # Introdução:

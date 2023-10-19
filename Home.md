@@ -42,7 +42,7 @@ Para colaborar efetivamente no desenvolvimento do sistema, os desenvolvedores de
 
 **1. Computador Pessoal:** Um computador pessoal (PC) ou laptop é essencial para o desenvolvimento. Ele deve ser capaz de executar as ferramentas de desenvolvimento e proporcionar um ambiente de trabalho confortável.
 
-**2. Figma: ** Acesso a um projeto dentro do Figma será essencial, pois lá será incluído os mockups com todas as padronização de todas as telas presentes no aplicativo. 
+**2. Figma:** Acesso a um projeto dentro do Figma será essencial, pois lá será incluído os mockups com todas as padronização de todas as telas presentes no aplicativo. 
 
 **3. Sistema Operacional:** O aplicativo é baseado em JavaScript e React Native e é compatível com uma variedade de sistemas operacionais, incluindo Windows, macOS e Linux. Certifique-se de ter um sistema operacional compatível.
 

@@ -20,10 +20,31 @@ O usuário irá baixar o aplicativo SHAPECO e irá fazer seu cadastro no mesmo, 
 O aplicativo em conjunto com profissionais de educação física e nutrição terá parâmetros pré-estabelecidos que irão identificar o que é necessário para cada usuário de acordo com o que o mesmo preencheu nos seus dados.
 Caso o usuário queira algo mais personalizado, o aplicativo irá possuir uma lista de contatos de profissionais localizado em sua região, vinculada ao sistema, para o mesmo considerar a contratação de profissionais especializados na área e receber uma melhor orientação.
 
+### Características gerais do aplicativo SHAPECÓ
+
+O aplicativo SHAPECO é uma plataforma voltada para o bem-estar, condicionamento físico e saúde dos usuários. Ele oferece uma série de recursos e funcionalidades, incluindo:
+
+**1. Cadastro de Usuário:** O aplicativo permite que os usuários se cadastrem, fornecendo informações básicas pessoais.
+
+**2. Opções de Escolha:** Os usuários têm a opção de escolher entre gerar uma dieta, treino ou ambos.
+
+**3. Preenchimento de Dados Fisiológicos:** Os usuários, ao selecionar a opção de dieta e/ou treino, devem preencher informações fisiológicas específicas relacionadas a essas escolhas. Isso pode incluir altura, peso, idade, nível de atividade física, metas de fitness, restrições alimentares, etc.
+
+**4. Geração de Dieta e/ou Treino:** Com base nas informações fornecidas pelo usuário, o aplicativo utiliza parâmetros pré-estabelecidos, possivelmente desenvolvidos em conjunto com profissionais de educação física e nutrição, para criar um plano de dieta e/ou treino personalizado.
+
+5. **Personalização:** Caso o usuário deseje um nível de personalização mais alto, o aplicativo oferece a opção de entrar em contato com profissionais de educação física e nutrição que estão localizados na região do usuário. Isso permite ao usuário considerar a contratação de profissionais especializados para obter orientação personalizada e direcionada.
+
+O aplicativo SHAPECO parece ser uma ferramenta abrangente que utiliza a tecnologia e o conhecimento de profissionais da área de saúde e condicionamento físico para ajudar os usuários a atingir seus objetivos de forma mais eficaz. Além disso, ao fornecer uma lista de profissionais locais, ele oferece a opção de buscar orientação especializada e suporte presencial, se necessário.
+
 ## Plataforma de desenvolvimento
-Hardware e software necessários para o desenvolvimento do projeto.
-Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto de
-software.
+
+Para colaborar efetivamente no desenvolvimento do sistema, os desenvolvedores devem ter acesso a hardware adequado. Recomenda-se o seguinte conjunto de equipamentos:
+
+**1. Computador Pessoal:** Um computador pessoal (PC) ou laptop é essencial para o desenvolvimento. Ele deve ser capaz de executar as ferramentas de desenvolvimento e proporcionar um ambiente de trabalho confortável.
+
+**2. Figma: ** Acesso a um projeto dentro do Figma será essencial, pois lá será incluído os mockups com todas as padronização de todas as telas presentes no aplicativo. 
+
+**3. Sistema Operacional:** O aplicativo é baseado em JavaScript e React Native e é compatível com uma variedade de sistemas operacionais, incluindo Windows, macOS e Linux. Certifique-se de ter um sistema operacional compatível.
 
 ## Plataforma de operação
 É o equipamento do cliente/usuário do sistema.

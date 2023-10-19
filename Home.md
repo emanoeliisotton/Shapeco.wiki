@@ -46,10 +46,20 @@ Para colaborar efetivamente no desenvolvimento do sistema, os desenvolvedores de
 
 **3. Sistema Operacional:** O aplicativo é baseado em JavaScript e React Native e é compatível com uma variedade de sistemas operacionais, incluindo Windows, macOS e Linux. Certifique-se de ter um sistema operacional compatível.
 
+**4. Servidor Web:** Você precisará de um servidor web para executar o sistema localmente.
+
+**5. JavaScript:** O sistema é escrito em JavaScript, portanto, é necessário ter o JS instalado no seu servidor. 
+
+**6. ReactNative:** O framework utilizado no aplicativo é o ReactNative.
+
+**7. Git:** O controle de versão é gerenciado usando o Git. Certifique-se de ter o Git instalado para clonar o repositório, fazer contribuições e acompanhar as atualizações.
+
+**8. Ambiente de Desenvolvimento Integrado (IDE):** Embora você possa usar um editor de texto simples, recomenda-se o uso de um IDE para JavaScript, como o Visual Studio Code, ou algum outro de sua preferência para facilitar o desenvolvimento.
+
+**9. Emulador para testes:** Tenha emuladores que suportem a execução do aplicativo para testar o sistema e verificar a experiência do usuário. 
+
 ## Plataforma de operação
-É o equipamento do cliente/usuário do sistema.
-Descreve-se aqui uma primeira visão das tecnologias para operacionalização do sistema, no
-contexto e ambiente do cliente.
+
 
 ## Definições e siglas
 Quaisquer siglas utilizadas no domínio do usuário e do vocabulário do usuário. Descreve-se

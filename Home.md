@@ -32,7 +32,7 @@ O aplicativo SHAPECO é uma plataforma voltada para o bem-estar, condicionamento
 
 **4. Geração de Dieta e/ou Treino:** Com base nas informações fornecidas pelo usuário, o aplicativo utiliza parâmetros pré-estabelecidos, possivelmente desenvolvidos em conjunto com profissionais de educação física e nutrição, para criar um plano de dieta e/ou treino personalizado.
 
-5. **Personalização:** Caso o usuário deseje um nível de personalização mais alto, o aplicativo oferece a opção de entrar em contato com profissionais de educação física e nutrição que estão localizados na região do usuário. Isso permite ao usuário considerar a contratação de profissionais especializados para obter orientação personalizada e direcionada.
+**5. Personalização:** Caso o usuário deseje um nível de personalização mais alto, o aplicativo oferece a opção de entrar em contato com profissionais de educação física e nutrição que estão localizados na região do usuário. Isso permite ao usuário considerar a contratação de profissionais especializados para obter orientação personalizada e direcionada.
 
 O aplicativo SHAPECO parece ser uma ferramenta abrangente que utiliza a tecnologia e o conhecimento de profissionais da área de saúde e condicionamento físico para ajudar os usuários a atingir seus objetivos de forma mais eficaz. Além disso, ao fornecer uma lista de profissionais locais, ele oferece a opção de buscar orientação especializada e suporte presencial, se necessário.
 

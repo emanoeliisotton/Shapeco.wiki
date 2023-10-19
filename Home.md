@@ -1,10 +1,12 @@
-# Título do projeto de Software:
+# SHAPECÓ - Sistema de dietas e treinos.
 
 Roteiro para especificação de requisitos.
 
 # Nome dos desenvolvedores:
-Radamés Pereira
-Monica Tissiani De Toni Pereira
+Camile Favero Piassa
+Emanoeli Trindade Isotton
+Jorge Gabriel Silva Lima
+João Vitor Guerguen
 
 # Introdução:
 ## Resumo do Projeto - Descrição textual:

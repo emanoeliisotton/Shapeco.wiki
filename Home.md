@@ -3,10 +3,12 @@
 Roteiro para especificação de requisitos.
 
 # Nome dos desenvolvedores:
-Camile Favero Piassa
-Emanoeli Trindade Isotton
-Jorge Gabriel Silva Lima
-João Vitor Guerguen
+
+- Camile F. Piassa
+- Emanoeli T. Isotton
+- João Vitor Guerguen
+- Jorge Gabriel S. Lima
+
 
 # Introdução:
 ## Resumo do Projeto - Descrição textual:

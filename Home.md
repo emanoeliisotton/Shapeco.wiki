@@ -60,6 +60,9 @@ Para colaborar efetivamente no desenvolvimento do sistema, os desenvolvedores de
 
 ## Plataforma de operação
 
+A plataforma de operação refere-se ao ambiente em que o sistema ou aplicativo é executado no equipamento do cliente ou usuário. Para o sistema de montagem de dietas e treinos e, inicialmente o sistema será disponibilizado em dispositivos móveis, suportando Android e IOS.
+
+Operação para dispositivos móveis: 
 
 ## Definições e siglas
 Quaisquer siglas utilizadas no domínio do usuário e do vocabulário do usuário. Descreve-se

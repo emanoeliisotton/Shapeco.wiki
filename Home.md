@@ -62,17 +62,30 @@ Para colaborar efetivamente no desenvolvimento do sistema, os desenvolvedores de
 
 A plataforma de operação refere-se ao ambiente em que o sistema ou aplicativo é executado no equipamento do cliente ou usuário. Para o sistema de montagem de dietas e treinos e, inicialmente o sistema será disponibilizado em dispositivos móveis, suportando Android e IOS.
 
-Operação para dispositivos móveis: 
+Operação para dispositivos móveis.
 
 ## Definições e siglas
-Quaisquer siglas utilizadas no domínio do usuário e do vocabulário do usuário. Descreve-se
-aqui a definição de todas as siglas, abreviações e termos usados.
+
+- Não se aplica.
 
 ## Perspectiva do produto
 
 ### Modos de operação
-Meios de acesso ao sistema e arquitetura do sistema. Identificam-se aqui os modos requeridos
-de operação, tais como: Back-end, Front-end, Móvel, Stand-alone etc.
+***
+
+O aplicativo SHAPECO opera em dispositivos móveis sendo compatível com IOS e ANDROID.
+
+**Acesso via Navegador Web**
+
+Os clientes/usuários podem acessar o aplicativo baixando o por meio da loja de aplicativos padrão do SO do dispositivo móvel do usuário com uma conexão à Internet. As principais características deste modo de operação incluem:
+
+1. **Multiplataforma**: O sistema é compatível com diversos sistemas operacionais, incluindo iOS e Android.
+
+2. **Interface de Usuário Amigável**: A interface de usuário é otimizada para proporcionar uma experiência intuitiva e eficaz, independentemente do tamanho da tela do dispositivo utilizado.
+
+3. **Acesso Seguro**: Os usuários acessam o sistema por meio de autenticação segura, garantindo a proteção de dados e informações sensíveis.
+
+4. **Atualizações Contínuas**: O sistema pode ser atualizado de forma transparente e regular para fornecer novas funcionalidades e melhorias de segurança.
 
 ### Requisitos de adaptação ao ambiente
 Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria,
@@ -82,9 +95,52 @@ ele será implantado. Por exemplo, parâmetros e métodos de configuração requ
 ambientes específicos devem ser descritos aqui.
 
 ## Funções do produto
-Funções básicas: R1.1 , R1.2, R1.3, ...
-Identificam-se aqui as principais funções que o produto desempenhará, descrevendo de forma
-sintética o objetivo de cada uma.
+
+Nesta seção, descreveremos as funções do produto, ou seja, as principais capacidades e características que o aplicativo deve oferecer. Cada função será detalhada por meio de requisitos específicos, identificados como R1.1, R1.2, etc.
+
+**R1.1 - Criar acesso ao aplicativo**
+
+**Descrição:** Após a instalação do APP no dispositivo móvel o aplicativo irá trazer uma tela de login, sendo possível escolher entre acessar uma conta ou cadastrar um nova. Durante o cadastros o aplicativo trará perguntas de dados simples e pessoais do usuário como, nome, idade, e-mail, número de telefone, endereço e usuário e senha.
+
+**R1.2 - Realizar login**
+
+**Descrição:** O aplicativo irá fornecer uma tela de login, sendo possível que o cliente através do usuário e senha criados no cadastro, realize o login no APP, ao realizar serão informados todos os dados e configurações já feitas pelo usuário, sendo possível que o mesmo visualize seu treino ou dieta, possibilitas de ofertas de alimentos e profissionais vinculados ao sistema.
+
+**R1.3 - Optar entre treino e dieta**
+
+**Descrição:** O aplicativo após preenchimento dos dados básicos trará uma tela com possibilidade de escolha para o usuário aonde o mesmo deverá escolher entre dieta e/ou treino. 
+
+**R1.3 - Preencher dados fisiológicos**
+
+**Descrição**: Quando escolhida a opção 'Treino' o sistema trará a tela de dados fisiológicos, aonde perguntas especificas sobre as condições de saúde do usuário serão feitas, como, 'Histórico de problemas cardíacos?', 'Histórico de problemas respiratórios?', 'Altura', 'Peso', entre outros dados que serão capazes de a partir disso processar um plano de treino de acordo com as necessidades do usuário.
+
+**R1.4 - Gerar plano de treinos**
+
+**Descrição:** A partir do fornecimento dos dados fisiológicos o sistema irá realizar o processamento dos mesmo e então informar o melhor plano de treino ao usuário.
+
+**R1.5 -Preenchimento de dados nutricionais**
+
+**Descrição**: Quando escolhida a opção 'Dieta' o sistema trará a tela de dados nutricionais, aonde perguntas especificas sobre as condições de saúde do usuário serão feitas, como, 'Alergias', 'Intolerâncias', 'Peso', 'Altura', entre outros dados que serão capazes de a partir disso processar uma dieta de acordo com as necessidades do usuário.
+
+**R1.6 - Gerar plano de dieta**
+
+**Descrição:** A partir do fornecimento dos dados nutricionais o sistema irá realizar o processamento dos mesmo e então informar o melhor plano de dieta ao usuário.
+
+**R1.7 - Apresentar comparações dos itens das dietas**
+
+**Descrição**: O sistema deve gerar relatórios detalhados sobre as solicitações de compra, o desempenho dos fornecedores, os materiais mais frequentemente solicitados e outras métricas úteis. Esses relatórios ajudarão na tomada de decisões e no gerenciamento de materiais.
+
+**R1.8 - Apresentar dados de profissionais integrados**
+
+**Descrição**: O sistema deve permitir a comunicação eficaz entre os almoxarifes e os fornecedores por meio de notificações automatizadas e mensagens internas no sistema. Isso garantirá uma colaboração eficiente.
+
+**R1.9 - Segurança e Autenticação**
+
+**Descrição**: O sistema deve garantir a segurança dos dados e informações confidenciais. Os usuários devem ser autenticados de forma segura e ter acesso somente às funções relevantes às suas atribuições.
+
+**R1.11 - Personalização**
+
+**Descrição**: O sistema deve permitir a personalização das preferências e configurações dos usuários, como notificações, idioma e layout.
 
 ## Características dos usuários
 Identificação da formação dos usuários para suas especialidades no uso do sistema, tal como

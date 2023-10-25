@@ -143,11 +143,9 @@ Nesta seção, descreveremos as funções do produto, ou seja, as principais cap
 **Descrição**: O sistema deve permitir a personalização das preferências e configurações dos usuários, como notificações, idioma e layout.
 
 ## Características dos usuários
-Identificação da formação dos usuários para suas especialidades no uso do sistema, tal como
-ensino-médio, graduação, especialista, engenheiro, doutor.
-Descrevem-se aqui as principais características dos grupos de usuários esperados para o
-produto, tais como cargo ou função, permissão de acesso, frequência de uso, nível de
-instrução, proficiência no processo de negócio e proficiência em informática.
+Recentemente a saúde e estética, aliada a prática de musculação, esportes e atividades físicas no geral, receberam um holofote muito grande das redes sociais, conscientizando e estimulando esse movimento, atingindo todas as faixas etárias, todavia em especial os jovens e adultos de ambos os gêneros, transcendendo limitações de regionalidade e classe social. Há uma grande disseminação de informações para esta grande massa, entretanto em meio a tantas informações, pessoas leigas e que estão "entrando neste mundo" agora, podem acabar recebendo informações divergentes, muitas vezes contraditórias, quanto ao ganho de massa, emagrecimento e condicionamento, isso porque há diversos biotipos, diversas técnicas que podem ser adaptadas para cada indivíduo, portanto o Shapecó tem a proposta de direcionar informações adaptadas e precisas para este usuário. 
+Para a utilização da plataforma não será necessária proficiência na área da informática, visto que o APP fará um direcionamento de informações, baseados em respostas do questionário inicial, parâmetros pré-definidos pelos profissionais da área, os quais darão embasamento ao projeto, não havendo muitas opções dentro da plataforma, desta forma dificilmente o usuário ficará perdido dentre as funcionalidades. 
+
 
 ## Restrições
 Como Lei Geral de proteção de dados, por exemplo.

@@ -46,17 +46,15 @@ Para colaborar efetivamente no desenvolvimento do sistema, os desenvolvedores de
 
 **3. Sistema Operacional:** O aplicativo é baseado em JavaScript e React Native e é compatível com uma variedade de sistemas operacionais, incluindo Windows, macOS e Linux. Certifique-se de ter um sistema operacional compatível.
 
-**4. Servidor Web:** Você precisará de um servidor web para executar o sistema localmente.
+**4. JavaScript:** O sistema é escrito em JavaScript, portanto, é necessário ter o JS instalado no seu servidor. 
 
-**5. JavaScript:** O sistema é escrito em JavaScript, portanto, é necessário ter o JS instalado no seu servidor. 
+**5. React Native:** O framework utilizado no aplicativo é o React Native.
 
-**6. React Native:** O framework utilizado no aplicativo é o React Native.
+**6. Git:** O controle de versão é gerenciado usando o Git. Certifique-se de ter o Git instalado para clonar o repositório, fazer contribuições e acompanhar as atualizações.
 
-**7. Git:** O controle de versão é gerenciado usando o Git. Certifique-se de ter o Git instalado para clonar o repositório, fazer contribuições e acompanhar as atualizações.
+**7. Ambiente de Desenvolvimento Integrado (IDE):** Embora você possa usar um editor de texto simples, recomenda-se o uso de um IDE para JavaScript, como o Visual Studio Code, ou algum outro de sua preferência que seja compatível a JS para facilitar o desenvolvimento.
 
-**8. Ambiente de Desenvolvimento Integrado (IDE):** Embora você possa usar um editor de texto simples, recomenda-se o uso de um IDE para JavaScript, como o Visual Studio Code, ou algum outro de sua preferência para facilitar o desenvolvimento.
-
-**9. Emulador para testes:** Tenha emuladores que suportem a execução do aplicativo para testar o sistema e verificar a experiência do usuário. 
+**8. Emulador para testes:** Tenha emuladores que suportem a execução do aplicativo para testar o sistema e verificar a experiência do usuário. 
 
 ## Plataforma de operação
 
@@ -73,7 +71,7 @@ Operação para dispositivos móveis.
 ### Modos de operação
 ***
 
-O aplicativo SHAPECÓ opera em dispositivos móveis, sendo compatível com IOS e ANDROID.
+O aplicativo SHAPECÓ opera em dispositivos móveis, sendo compatível com iOS e Android.
 
 **Acesso via Navegador Web**
 

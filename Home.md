@@ -16,25 +16,25 @@
 
 ## Resumo do Projeto - Descrição textual:
 
-O usuário irá baixar o aplicativo SHAPECO e irá fazer seu cadastro no mesmo, irá preencher seus dados básicos pessoais e escolher se deseja gerar uma dieta e/ou treino, ao selecionar tais opções, podendo escolher as duas, o usuário irá dentro de um formulário informar seus dados fisiológicos, específicos para cada opção e a partir de tais informações o aplicativo irá gerar a dieta e/ou treino. 
-O aplicativo em conjunto com profissionais de educação física e nutrição terá parâmetros pré-estabelecidos que irão identificar o que é necessário para cada usuário de acordo com o que o mesmo preencheu nos seus dados.
+O usuário irá baixar o aplicativo SHAPECÓ e irá fazer seu cadastro no mesmo, irá preencher seus dados básicos pessoais e escolher se deseja gerar uma dieta e/ou treino, ao selecionar tais opções, podendo escolher as duas, o usuário irá dentro de um formulário informar seus dados fisiológicos, específicos para cada opção e a partir de tais informações o aplicativo irá gerar a dieta e/ou treino. 
+Em conjunto com profissionais de educação física e nutrição, o aplicativo terá parâmetros pré-estabelecidos que irão identificar o que é necessário para cada usuário de acordo com o que o mesmo preencheu nos seus dados.
 Caso o usuário queira algo mais personalizado, o aplicativo irá possuir uma lista de contatos de profissionais localizado em sua região, vinculada ao sistema, para o mesmo considerar a contratação de profissionais especializados na área e receber uma melhor orientação.
 
 ### Características gerais do aplicativo SHAPECÓ
 
-O aplicativo SHAPECO é uma plataforma voltada para o bem-estar, condicionamento físico e saúde dos usuários. Ele oferece uma série de recursos e funcionalidades, incluindo:
+O aplicativo SHAPECÓ é uma plataforma voltada para o bem-estar, condicionamento físico e saúde dos usuários. Ele oferece uma série de recursos e funcionalidades, incluindo:
 
 **1. Cadastro de Usuário:** O aplicativo permite que os usuários se cadastrem, fornecendo informações básicas pessoais.
 
 **2. Opções de Escolha:** Os usuários têm a opção de escolher entre gerar uma dieta, treino ou ambos.
 
-**3. Preenchimento de Dados Fisiológicos:** Os usuários, ao selecionar a opção de dieta e/ou treino, devem preencher informações fisiológicas específicas relacionadas a essas escolhas. Isso pode incluir altura, peso, idade, nível de atividade física, metas de fitness, restrições alimentares, etc.
+**3. Preenchimento de Dados Fisiológicos:** Os usuários, ao selecionar a opção de dieta e/ou treino, devem preencher informações fisiológicas específicas relacionadas a essas escolhas. Isso pode incluir altura, peso, idade, nível de atividade física, metas fitness, restrições alimentares, etc.
 
 **4. Geração de Dieta e/ou Treino:** Com base nas informações fornecidas pelo usuário, o aplicativo utiliza parâmetros pré-estabelecidos, possivelmente desenvolvidos em conjunto com profissionais de educação física e nutrição, para criar um plano de dieta e/ou treino personalizado.
 
 **5. Personalização:** Caso o usuário deseje um nível de personalização mais alto, o aplicativo oferece a opção de entrar em contato com profissionais de educação física e nutrição que estão localizados na região do usuário. Isso permite ao usuário considerar a contratação de profissionais especializados para obter orientação personalizada e direcionada.
 
-O aplicativo SHAPECO parece ser uma ferramenta abrangente que utiliza a tecnologia e o conhecimento de profissionais da área de saúde e condicionamento físico para ajudar os usuários a atingir seus objetivos de forma mais eficaz. Além disso, ao fornecer uma lista de profissionais locais, ele oferece a opção de buscar orientação especializada e suporte presencial, se necessário.
+O aplicativo SHAPECÓ parece ser uma ferramenta abrangente que utiliza a tecnologia e o conhecimento de profissionais da área de saúde e condicionamento físico para ajudar os usuários a atingir seus objetivos de forma mais eficaz. Além disso, ao fornecer uma lista de profissionais locais, ele oferece a opção de buscar orientação especializada e suporte presencial, se necessário.
 
 ## Plataforma de desenvolvimento
 
@@ -50,7 +50,7 @@ Para colaborar efetivamente no desenvolvimento do sistema, os desenvolvedores de
 
 **5. JavaScript:** O sistema é escrito em JavaScript, portanto, é necessário ter o JS instalado no seu servidor. 
 
-**6. ReactNative:** O framework utilizado no aplicativo é o ReactNative.
+**6. React Native:** O framework utilizado no aplicativo é o React Native.
 
 **7. Git:** O controle de versão é gerenciado usando o Git. Certifique-se de ter o Git instalado para clonar o repositório, fazer contribuições e acompanhar as atualizações.
 
@@ -73,11 +73,11 @@ Operação para dispositivos móveis.
 ### Modos de operação
 ***
 
-O aplicativo SHAPECO opera em dispositivos móveis sendo compatível com IOS e ANDROID.
+O aplicativo SHAPECÓ opera em dispositivos móveis, sendo compatível com IOS e ANDROID.
 
 **Acesso via Navegador Web**
 
-Os clientes/usuários podem acessar o aplicativo baixando o por meio da loja de aplicativos padrão do SO do dispositivo móvel do usuário com uma conexão à Internet. As principais características deste modo de operação incluem:
+Os clientes/usuários podem acessar o aplicativo baixando-o por meio da loja de aplicativos padrão do SO do dispositivo móvel do usuário com uma conexão à Internet. As principais características deste modo de operação incluem:
 
 1. **Multiplataforma**: O sistema é compatível com diversos sistemas operacionais, incluindo iOS e Android.
 
@@ -88,11 +88,8 @@ Os clientes/usuários podem acessar o aplicativo baixando o por meio da loja de 
 4. **Atualizações Contínuas**: O sistema pode ser atualizado de forma transparente e regular para fornecer novas funcionalidades e melhorias de segurança.
 
 ### Requisitos de adaptação ao ambiente
-Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria,
-automação, protocolos de comunicação específicos.
-Definem-se aqui possíveis requisitos de adaptação do produto aos ambientes particulares onde
-ele será implantado. Por exemplo, parâmetros e métodos de configuração requeridos para
-ambientes específicos devem ser descritos aqui.
+
+- Não se aplica.
 
 ## Funções do produto
 
@@ -100,7 +97,7 @@ Nesta seção, descreveremos as funções do produto, ou seja, as principais cap
 
 **R1.1 - Criar acesso ao aplicativo**
 
-**Descrição:** Após a instalação do APP no dispositivo móvel o aplicativo irá trazer uma tela de login, sendo possível escolher entre acessar uma conta ou cadastrar um nova. Durante o cadastros o aplicativo trará perguntas de dados simples e pessoais do usuário como, nome, idade, e-mail, número de telefone, endereço e usuário e senha.
+**Descrição:** Após a instalação do APP no dispositivo móvel o aplicativo irá trazer uma tela de login, sendo possível escolher entre acessar uma conta ou cadastrar uma nova. Durante o cadastros o aplicativo trará perguntas de dados simples e pessoais do usuário como, nome, idade, e-mail, número de telefone, endereço e usuário e senha.
 
 **R1.2 - Realizar login**
 
@@ -108,55 +105,61 @@ Nesta seção, descreveremos as funções do produto, ou seja, as principais cap
 
 **R1.3 - Optar entre treino e dieta**
 
-**Descrição:** O aplicativo após preenchimento dos dados básicos trará uma tela com possibilidade de escolha para o usuário aonde o mesmo deverá escolher entre dieta e/ou treino. 
+**Descrição:** O aplicativo após preenchimento dos dados básicos trará uma tela com possibilidade de escolha para o usuário onde o mesmo deverá escolher entre dieta e/ou treino. 
 
-**R1.3 - Preencher dados fisiológicos**
+**R1.4 - Preencher dados fisiológicos**
 
-**Descrição**: Quando escolhida a opção 'Treino' o sistema trará a tela de dados fisiológicos, aonde perguntas especificas sobre as condições de saúde do usuário serão feitas, como, 'Histórico de problemas cardíacos?', 'Histórico de problemas respiratórios?', 'Altura', 'Peso', entre outros dados que serão capazes de a partir disso processar um plano de treino de acordo com as necessidades do usuário.
+**Descrição:** Quando escolhida a opção 'Treino' o sistema trará a tela de dados fisiológicos, onde perguntas específicas sobre as condições de saúde do usuário serão feitas, como, 'Histórico de problemas cardíacos?', 'Histórico de problemas respiratórios?', 'Altura', 'Peso', entre outros dados que serão capazes de a partir disso processar um plano de treino de acordo com as necessidades do usuário.
 
-**R1.4 - Gerar plano de treinos**
+**R1.5 - Gerar plano de treinos**
 
 **Descrição:** A partir do fornecimento dos dados fisiológicos o sistema irá realizar o processamento dos mesmo e então informar o melhor plano de treino ao usuário.
 
-**R1.5 -Preenchimento de dados nutricionais**
+**R1.6 - Preenchimento de dados nutricionais**
 
-**Descrição**: Quando escolhida a opção 'Dieta' o sistema trará a tela de dados nutricionais, aonde perguntas especificas sobre as condições de saúde do usuário serão feitas, como, 'Alergias', 'Intolerâncias', 'Peso', 'Altura', entre outros dados que serão capazes de a partir disso processar uma dieta de acordo com as necessidades do usuário.
+**Descrição:** Quando escolhida a opção 'Dieta' o sistema trará a tela de dados nutricionais, aonde perguntas específicas sobre as condições de saúde do usuário serão feitas, como, 'Alergias', 'Intolerâncias', 'Peso', 'Altura', entre outros dados que serão capazes de a partir disso processar uma dieta de acordo com as necessidades do usuário.
 
-**R1.6 - Gerar plano de dieta**
+**R1.7 - Gerar plano de dieta**
 
 **Descrição:** A partir do fornecimento dos dados nutricionais o sistema irá realizar o processamento dos mesmo e então informar o melhor plano de dieta ao usuário.
 
-**R1.7 - Apresentar comparações dos itens das dietas**
+**R1.8 - Apresentar comparações dos itens das dietas**
 
-**Descrição**: O sistema deve gerar relatórios detalhados sobre as solicitações de compra, o desempenho dos fornecedores, os materiais mais frequentemente solicitados e outras métricas úteis. Esses relatórios ajudarão na tomada de decisões e no gerenciamento de materiais.
+**Descrição:** O aplicativo apresentará ao usuário uma tela com ofertas próximas a localização atual do usuário, disponibilizando o nome dos estabelecimentos, sua localização completa e preço do produto. Também haverá a possibilidade de ajustar certos itens da dieta. Este processo deve acontecer dentre as possibilidades também já pré-estabelecidas pelo aplicativo, levando em consideração a proporção calórica entre um item e outro, por exemplo, caso o usuário opte por substituir uma porção de banana, o aplicativo lhe dará três opções dentre as quais estariam, mamão, maçã e pera. Supomos que este último opte pelo mamão, então o aplicativo fará um cálculo caloricamente  proporcional, substituindo a porção pelo novo alimento.
 
-**R1.8 - Apresentar dados de profissionais integrados**
+**R1.9 - Apresentar dados de profissionais integrados**
 
-**Descrição**: O sistema deve permitir a comunicação eficaz entre os almoxarifes e os fornecedores por meio de notificações automatizadas e mensagens internas no sistema. Isso garantirá uma colaboração eficiente.
+**Descrição:** O aplicativo contará com uma tela de visualização ao usuário onde disponibilizará contatos e dados básicos sobre profissionais da área de nutrição e educação física os quais estão vinculados diretamente com a organização do aplicativo, e que estão aptos a disponibilizar atendimentos mais pessoais e completos aos usuários que o desejam. 
 
-**R1.9 - Segurança e Autenticação**
+**R1.10 - Segurança e Autenticação**
 
-**Descrição**: O sistema deve garantir a segurança dos dados e informações confidenciais. Os usuários devem ser autenticados de forma segura e ter acesso somente às funções relevantes às suas atribuições.
+**Descrição:** O sistema deve garantir a segurança dos dados e informações confidenciais. Os usuários devem ser autenticados de forma segura e ter acesso somente às funções relevantes às suas atribuições.
 
 **R1.11 - Personalização**
 
-**Descrição**: O sistema deve permitir a personalização das preferências e configurações dos usuários, como notificações, idioma e layout.
+**Descrição:** O sistema deve permitir a personalização das preferências e configurações dos usuários, como notificações, idioma e layout.
+
+**R1.12 - Localização**
+
+**Descrição:** O aplicativo solicitará ao usuário se ele permite a utilização de sua localização para assim disponibilizar de dados mais exatos em relação a visualização de ofertas e profissionais próximos.
 
 ## Características dos usuários
-Recentemente a saúde e estética, aliada a prática de musculação, esportes e atividades físicas no geral, receberam um holofote muito grande das redes sociais, conscientizando e estimulando esse movimento, atingindo todas as faixas etárias, todavia em especial os jovens e adultos de ambos os gêneros, transcendendo limitações de regionalidade e classe social. Há uma grande disseminação de informações para esta grande massa, entretanto em meio a tantas informações, pessoas leigas e que estão "entrando neste mundo" agora, podem acabar recebendo informações divergentes, muitas vezes contraditórias, quanto ao ganho de massa, emagrecimento e condicionamento, isso porque há diversos biotipos, diversas técnicas que podem ser adaptadas para cada indivíduo, portanto o Shapecó tem a proposta de direcionar informações adaptadas e precisas para este usuário. 
-Para a utilização da plataforma não será necessária proficiência na área da informática, visto que o APP fará um direcionamento de informações, baseados em respostas do questionário inicial, parâmetros pré-definidos pelos profissionais da área, os quais darão embasamento ao projeto, não havendo muitas opções dentro da plataforma, desta forma dificilmente o usuário ficará perdido dentre as funcionalidades. 
+
+Recentemente a saúde e estética, aliada a prática de musculação, esportes e atividades físicas no geral, receberam um holofote muito grande das redes sociais, conscientizando e estimulando esse movimento, atingindo todas as faixas etárias, todavia em especial os jovens e adultos de ambos os gêneros, transcendendo limitações de regionalidade e classe social. Há uma grande disseminação de informações para esta grande massa, entretanto em meio a tantas informações, pessoas leigas e que estão "entrando neste mundo" agora, podem acabar recebendo informações divergentes, muitas vezes contraditórias, quanto ao ganho de massa, emagrecimento e condicionamento, isso porque há diversos biotipos, diversas técnicas que podem ser adaptadas para cada indivíduo, portanto o SHAPECÓ tem a proposta de direcionar informações adaptadas e precisas para este usuário. 
+
+Para a utilização da plataforma não será necessária proficiência na área da informática, visto que o APP fará um direcionamento de informações, baseados em respostas do questionário inicial, parâmetros pré-definidos pelos profissionais da área, os quais darão embasamento ao projeto, não havendo muitas opções dentro da plataforma, desta forma dificilmente o usuário ficará perdido dentre as funcionalidades. Não se faz necessário ter uma proficiência no campo de nutrição/educação física, ou caso o tenha, não afetará a experiência do usuário, visto que os treinos e dietas são personalizados pelo sistema, permitindo pequenos ajustes, dentre opções também já pré-definidas para que o usuário possa adaptar moderadamente seu plano de treino/dieta. 
 
 
 ## Restrições
-Como Lei Geral de proteção de dados, por exemplo.
-Descrevem-se aqui aspectos técnicos e gerenciais que possam limitar as opções dos
-desenvolvedores, tais como restrições legais.
+
+Como haverá um perfil de usuário, o qual será utilizado para fazer login e acompanhar seu respectivo plano de dieta/treinos, por consequência haverá informações pessoais quanto aos dados fisiológicos do indivíduo, porém essas informações do perfil não serão disponibilizadas para que outros usuários possam visualizar. Desta forma, o aplicativo irá trazer mais privacidade e confidencialidade, bem como os dados serão tratados adequadamente conforme a Lei 3.709/2018, Lei geral de proteção de dados pessoais (LGPD). 
+Ainda neste tópico, também haverá restrições e protocolos a serem seguidos quanto às informações de pessoas jurídicas (supermercados, atacados e fruteiras), as quais farão parte da função de dieta, disponibilizando-nos APIs para integração dos itens e valores, que obrigatoriamente precisarão de confidencialidade, seguindo os processos de compliance.
+Por fim, o APP não será capaz de discernir quais respostas são verdadeiras ou não de um usuário quanto ao questionário, bem como qualquer indivíduo poderá criar uma conta, desde que possua um endereço de e-mail que não esteja em uso dentro da plataforma, podendo ocasionar em usuários indisplicentes, que podem criar perfis totalmente fictícios, havendo uma verificação de Captcha, para que não seja possível utilizar robôs para criar perfis falsos.
+
 
 ## Hipóteses de trabalho
-Por exemplo: Sistema operacional, versão de ferramentas de software, licenças de bibliotecas e
-de subsistemas. Descrevem-se aqui fatores que não são restrições limitativas do desempenho,
-como na subseção anterior, mas fatores cuja alteração requer modificações na ER, como, por
-exemplo, versão a ser utilizada do ambiente operacional ou plataforma de desenvolvimento.
+
+Aplicação apenas em ambientes de dispositivos móveis que utilizam IOS ou Android.
 
 # Requisitos específicos
 
@@ -185,22 +188,114 @@ Incluir todos os casos de uso que se pretende implementar em uma liberação. Po
 ainda um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
 
 ### Fluxos dos casos de uso
-Casos de Uso Expandidos e Diagramas de Atividades.
-a. Pré-condições para a realização do caso de uso.
-b. Fluxo principal do caso de uso (sucesso), descrito na forma de uma sequência de
-passos.
-c. Fluxos alternativos do caso de uso.
-d. Descrições mais formais, como diagramas de estado ou de atividade, se a
-complexidade do caso de uso exigir.
-e. Observações.
+
+#### Caso de uso 1
+
+Atores: Usuário
+
+Propósito:  Cadastro do usuário no aplicativo.
+
+Descrição: O usuário irá realizar o cadastro em nosso aplicativo, preenchendo um formulário com os dados básicos, como: Nome, sobrenome, idade, e-mail, número de telefone, endereço e senha.
+
+Tipo: Primário, essencial
+
+Referências (funções básicas): R1.1 R1.2
+
+***
+
+#### Caso de uso 2
+
+Atores: Usuário 
+
+Propósito: Fornecer Dieta
+
+Descrição: O usuário irá dar início a segunda parte do cadastro, caso o mesmo tenha escolhido a opção de dieta, ele terá que preencher os seus dados nutricionais, aos quais receberão dados como, alergias, peso, altura, quadros clínicos específicos como pressão alta e diabetes, entre outros, após isso o sistema irá gerar uma dieta (genérica) em cima dos parâmetros fornecidos pelo usuário.
+
+Tipo: Primário, essencial
+
+Referências (funções básicas): R1.3, R1.6, R1.7.
+
+
+***
+
+
+#### Caso de uso 3
+
+Atores: Usuário 
+
+Propósito: Fornecer Treino
+
+Descrição: O usuário irá dar início a segunda parte do cadastro, caso tenha escolhido somente a treino, o mesmo irá preencher os seus dados fisiológicos, onde será solicitado informações como, limitações físicas, como lesões, problemas cardíacos ou respiratórios, entre outros, bem como selecionará a modalidade que deseja praticar, como musculação ou calistenia, após isso o sistema irá gerar um treino (genérico) em cima dos parâmetros fornecidos pelo usuário.
+
+Tipo: Primário, essencial
+
+Referências (funções básicas): R1.3, R1.4, R1.5.
+
+
+***
+
+#### Caso de uso 4
+
+Atores: Usuário e sistema
+
+Propósito: Fornecer Treino e dieta
+
+Descrição: O usuário dará início a segunda parte do cadastro, onde ele terá escolhido ambas as opções, treino e dieta, o mesmo deverá preencher seus dados nutricionais e fisiológicos, e então o sistema irá gerar um treino e dieta (genérica) em cima dos parâmetros fornecidos pelo usuário.
+
+Tipo: Primário, essencial
+
+Referências (funções básicas): R1.3, R1.4, R1.5, R1.6, R1.7.
+
+***
+
+#### Caso de uso 5
+
+Atores: Sistema
+
+Propósito: Comparar dieta com valores reais e possibilitando alterações
+
+Descrição: Após o cadastro do usuário e preenchimento de todas as informações necessárias, caso tal tenha escolhido a opção de dieta, o sistema trará para o mesmo uma tela com uma lista de ofertas dos itens de acordo com a dieta com a possibilidade de ajustar um item por refeição. Esse ajuste deve acontecer dentre as possibilidades também já pré-estabelecidas pelo aplicativo, levando em consideração a proporção calórica entre um item e outro, por exemplo, caso o usuário opte por substituir uma porção de banana, o aplicativo lhe dará três opções dentre as quais estariam, mamão, maçã e pera. Supomos que este último opte pelo mamão, então o aplicativo fará um cálculo caloricamente  proporcional, substituindo a porção pelo novo alimento.
+
+Tipo: Secundário
+
+Referências (funções básicas): R1.8
+
+
+***
+#### Caso de uso 6
+
+Atores: Usuário, sistema e profissional
+
+Propósito: Caso o usuário deseje uma dieta e/ou treino mais elaborado pode ser redirecionado para o contato de um profissional da respectiva área.
+
+Descrição: Caso o usuário tenha algum problema de saúde ou deseja uma dieta ou treino mais elaborados que se adequa mais a ela (usuário), pode encontrar no aplicativo uma tela, que será feito o redirecionamento para entrar em contato com profissionais da área.
+
+Tipo: Secundário 
+
+Referências (funções básicas): R1.9
+
+***
+#### Caso de uso 6
+
+Atores: Sistema e Usuário.
+
+Propósito: Personalização
+
+Descrição: O Sistema irá possibilitar ao usuário a opção de configurar o layout, notificação e idioma da forma que melhor lhe agrade.
+
+Tipo: Secundário 
+
+Referências (funções básicas): R1.11
+ 
 
 ## Requisitos não-funcionais
 
 ### Requisitos de desempenho
-Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios.
-Requisitos de desempenho devem ser especificados de forma quantitativa e mensurável.
+
+- Em planejamento.
 
 ### Requisitos de dados persistentes
+
 Sistemas de gerenciamento de banco de dados e modelo de persistência.
 Descrevem-se aqui estruturas lógicas de dados persistentes, que mantém seu valor após a
 execução do programa e que sejam usadas pelo produto. Cada estrutura de dados pode ser,
@@ -208,13 +303,13 @@ por exemplo, um arquivo convencional ou uma tabela em um banco de dados.
 Obs.: Incluir aqui o modelo de banco de dados.
 
 ### Restrições ao desenho
-Restrições de projeto impostas por padrões externos, com influência da legislação, tipo
-legislação fiscal municipal, estadual e federal.
+
+- Em planejamento.
 
 ### Atributos de Qualidade
+
 Indica os atributos de qualidade, seguindo as características e sub características
-recomendadas pela norma [ISO-9126](https://drive.google.com/open?id=14-
-OfxrvT5pD4sblFt234r8NPBNwt2HmG) ou mais atual.
+recomendadas pela norma [ISO-9126](https://drive.google.com/open?id=14-OfxrvT5pD4sblFt234r8NPBNwt2HmG) ou mais atual.
 
 ## Objetos/Classes
 
@@ -239,13 +334,20 @@ software orientados a objetos.
 As tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points -
 UCP.
 
-Incluir: 
+# Design Thinking
 
-- Design Thinking
-- Matriz CSD
-- BPMN
+![Concepção da ideia](https://github.com/emanoeliisotton/Shapeco/blob/main/Apresenta%C3%A7%C3%A3o%201_%20Concep%C3%A7%C3%A3o%20da%20ideia%20(2).png)
+
+# Matriz CSD
+
+![Matriz CSD](https://github.com/emanoeliisotton/Shapeco/blob/main/Apresenta%C3%A7%C3%A3o%202_%20Matriz%20CSD.png)
+
+# BPMN
+
+![BPMN](https://github.com/emanoeliisotton/Shapeco/blob/main/BPMN.png)
 
 # Referências
 IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.
 IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes
 — Requirements engineering.
+

@@ -1,7 +1,7 @@
 # SHAPECÓ - Sistema de dietas e treinos.
 
 
-# Nome dos desenvolvedores:
+## Nome dos desenvolvedores:
 
  Camile F. Piassa
 
@@ -275,7 +275,7 @@ Tipo: Secundário
 Referências (funções básicas): R1.9
 
 ***
-#### Caso de uso 6
+#### Caso de uso 7
 
 Atores: Sistema e Usuário.
 

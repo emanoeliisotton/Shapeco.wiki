@@ -330,9 +330,8 @@ responsabilidades com GRASP (General Responsibility Assignment Software Patterns
 um conjunto de princípios e diretrizes para atribuição de responsabilidades em projetos de
 software orientados a objetos.
 
-# Análise de UCP
-As tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points -
-UCP.
+
+***
 
 ![LOGO](https://github.com/emanoeliisotton/Shapeco/blob/main/Apresenta%C3%A7%C3%A3o%201_%20Concep%C3%A7%C3%A3o%20da%20ideia.png)
 

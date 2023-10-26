@@ -189,6 +189,16 @@ ainda um certo caso de uso e seus relacionamentos, todos os casos de uso para um
 
 ### Fluxos dos casos de uso
 
+Atores:
+
+- Usuários;
+
+- Profissionais;
+
+- Estabelecimentos;
+
+- Sistema.
+
 #### Caso de uso 1
 
 Atores: Usuário

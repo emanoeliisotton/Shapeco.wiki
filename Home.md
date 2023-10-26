@@ -16,7 +16,7 @@
 
 ## Resumo do Projeto - Descrição textual:
 
-O usuário irá baixar o aplicativo SHAPECÓ e irá fazer seu cadastro no mesmo, irá preencher seus dados básicos pessoais e escolher se deseja gerar uma dieta e/ou treino, ao selecionar tais opções, podendo escolher as duas, o usuário irá dentro de um formulário informar seus dados fisiológicos, específicos para cada opção e a partir de tais informações o aplicativo irá gerar a dieta e/ou treino. 
+O usuário irá baixar o aplicativo SHAPECÓ e fará seu cadastro no mesmo, realizará o preenchimento de seus dados básicos pessoais e escolher se deseja gerar uma dieta e/ou treino, ao selecionar tais opções, podendo escolher ambas, este último informará dentro de um formulário informar seus dados fisiológicos, específicos para cada opção e a partir de tais informações o aplicativo desenvolve a dieta e/ou treino. 
 Em conjunto com profissionais de educação física e nutrição, o aplicativo terá parâmetros pré-estabelecidos que irão identificar o que é necessário para cada usuário de acordo com o que o mesmo preencheu nos seus dados.
 Caso o usuário queira algo mais personalizado, o aplicativo irá possuir uma lista de contatos de profissionais localizado em sua região, vinculada ao sistema, para o mesmo considerar a contratação de profissionais especializados na área e receber uma melhor orientação.
 

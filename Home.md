@@ -334,6 +334,8 @@ software orientados a objetos.
 As tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points -
 UCP.
 
+![LOGO](https://github.com/emanoeliisotton/Shapeco/blob/main/Apresenta%C3%A7%C3%A3o%201_%20Concep%C3%A7%C3%A3o%20da%20ideia.png)
+
 # Design Thinking
 
 ![Concepção da ideia](https://github.com/emanoeliisotton/Shapeco/blob/main/Apresenta%C3%A7%C3%A3o%201_%20Concep%C3%A7%C3%A3o%20da%20ideia%20(2).png)

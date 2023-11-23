@@ -178,7 +178,28 @@ Modelo UML de Casos de Uso.
 
 
 ### Fluxos dos casos de uso
+![imagem_2023-11-23_195851138](https://github.com/emanoeliisotton/Shapeco/assets/105565673/22fe4eef-02a7-441e-8a92-bdb8435e6234)
+```
+actor Usuário
+actor Sistema
+  Usuário -- (Acessar o aplicativo)
+  Usuário -- (Criar conta ou realizar login)
+  Usuário -- (Preencher dados básicos)
+  Sistema -- (Fornecer opções de treino, dieta ou ambos)
+  Usuário -- (Escolher opção desejada)
+  Usuário -- (Preencher dados específicos)
+  Sistema -- (Gerar plano, dieta e comparações de preços ou ambos)
+  top to bottom direction
+  (Criar conta ou realizar login) ..> (Acessar o aplicativo) : <include>
+  (Preencher dados básicos) ..> (Criar conta ou realizar login) : <include>
+ (Preencher dados específicos) ..> (Escolher opção desejada) : <include>  
+  (Escolher opção desejada) ..> (Preencher dados básicos) : <include>
+  (Escolher opção desejada) ..> (Fornecer opções de treino, dieta ou ambos) : <include>
+  (Gerar plano, dieta e comparações de preços ou ambos) ..> (Preencher dados específicos) : <include>
+  (Gerar plano, dieta e comparações de preços ou ambos) ..> (Escolher opção desejada) : <include>
 
+}
+```
 Atores:
 
 - Usuários;

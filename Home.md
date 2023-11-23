@@ -13,15 +13,15 @@
  Jorge Gabriel S. Lima
 
 
-# Introdução:
+# 1. Introdução:
 
-## Resumo do Projeto - Descrição textual:
+## 1.1.1 Resumo do Projeto - Descrição textual:
 
 O usuário irá baixar o aplicativo SHAPECÓ e fará seu cadastro no mesmo, realizará o preenchimento de seus dados básicos pessoais e escolher se deseja gerar uma dieta e/ou treino, ao selecionar tais opções, podendo escolher ambas, este último informará dentro de um formulário informar seus dados fisiológicos, específicos para cada opção e a partir de tais informações o aplicativo desenvolve a dieta e/ou treino. 
 Em conjunto com profissionais de educação física e nutrição, o aplicativo terá parâmetros pré-estabelecidos que irão identificar o que é necessário para cada usuário de acordo com o que o mesmo preencheu nos seus dados.
 Caso o usuário queira algo mais personalizado, o aplicativo irá possuir uma lista de contatos de profissionais localizado em sua região, vinculada ao sistema, para o mesmo considerar a contratação de profissionais especializados na área e receber uma melhor orientação.
 
-### Características gerais do aplicativo SHAPECÓ
+### 1.1.2 Características gerais do aplicativo SHAPECÓ
 
 O aplicativo SHAPECÓ é uma plataforma voltada para o bem-estar, condicionamento físico e saúde dos usuários. Ele oferece uma série de recursos e funcionalidades, incluindo:
 
@@ -37,7 +37,7 @@ O aplicativo SHAPECÓ é uma plataforma voltada para o bem-estar, condicionament
 
 O aplicativo SHAPECÓ parece ser uma ferramenta abrangente que utiliza a tecnologia e o conhecimento de profissionais da área de saúde e condicionamento físico para ajudar os usuários a atingir seus objetivos de forma mais eficaz. Além disso, ao fornecer uma lista de profissionais locais, ele oferece a opção de buscar orientação especializada e suporte presencial, se necessário.
 
-## Plataforma de desenvolvimento
+## 1.2 Plataforma de desenvolvimento
 
 Para colaborar efetivamente no desenvolvimento do sistema, os desenvolvedores devem ter acesso a hardware adequado. Recomenda-se o seguinte conjunto de equipamentos:
 
@@ -160,31 +160,22 @@ Por fim, o APP não será capaz de discernir quais respostas são verdadeiras ou
 
 Aplicação apenas em ambientes de dispositivos móveis que utilizam IOS ou Android.
 
-# Requisitos específicos
+# 2. Requisitos específicos
 
-## Interfaces externas
+## 2.1 Interfaces externas
 
-### Visão geral
-Tipos de interface, relatórios, gráficos, dashboards.
-Descreve-se aqui, de forma detalhada, todas as entradas e saídas do produto.
+### 2.1.1 Visão geral
+O usuário irá baixar o aplicativo SHAPECÓ e fará seu cadastro no mesmo, realizará o preenchimento de seus dados básicos pessoais e escolher se deseja gerar uma dieta e/ou treino, ao selecionar tais opções, podendo escolher ambas, este último informará dentro de um formulário informar seus dados fisiológicos, específicos para cada opção e a partir de tais informações o aplicativo desenvolve a dieta e/ou treino. 
 
 ### Requisitos para interfaces gráficas de usuário
 Mockups e wireframes.
-Sugere-se, no caso de interfaces gráficas, a inclusão dos seguintes elementos:
-a. Um esboço do layout gráfico sugerido para a interface.
-b. Uma descrição dos relacionamentos com outras interfaces.
-c. Um diagrama de estados/atividades, caso necessário para melhor entender-se o
-comportamento requerido da interface.
-d. Uma lista dos campos de dados da interface.
-e. Uma lista dos comandos da interface.
-f. BPM.
+Em planejamento.
 
 ## Requisitos funcionais
 
 ### Diagramas de casos de uso
 Modelo UML de Casos de Uso.
-Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir
-ainda um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
+
 
 ### Fluxos dos casos de uso
 
@@ -197,6 +188,7 @@ Atores:
 - Estabelecimentos;
 
 - Sistema.
+Caso de uso
 
 #### Caso de uso 1
 

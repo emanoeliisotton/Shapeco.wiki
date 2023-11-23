@@ -353,3 +353,5 @@ IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life
 # 7. BPMN
 ![BPMN](https://github.com/emanoeliisotton/Shapeco/assets/133797327/04a8e466-cac8-4952-aaa9-fd181f497ca4)
 
+![LOGO](https://github.com/emanoeliisotton/Shapeco/blob/main/Apresenta%C3%A7%C3%A3o%201_%20Concep%C3%A7%C3%A3o%20da%20ideia.png)
+

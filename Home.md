@@ -178,7 +178,74 @@ actor Sistema
 
 }
 ```
+![imagem_2023-11-23_202029623](https://github.com/emanoeliisotton/Shapeco/assets/105565673/bcb1de49-07c2-4336-a5b2-6dab268d86b7)
+```
+@startuml
+class Usuario {
+  + Nome: String
+  + Sobrenome: String
+  + Idade: int
+  + Email: String
+  + NumeroTelefone: String
+  + Endereco: String
+  + Senha: String
+  }
 
+
+
+class treino{
+  + Peso: float
+  + Altura: float
+ 	  + LimitacoesFisicas: String
+  + ProblemasCardiacos: boolean
+  + ProblemasRespiratorios: boolean
+  + ModalidadeTreino: String
+ 	  + ... // Outros dados relacionados a treinos
+}
+class dieta{
++ Alergias: String
+ 	 + Peso: float
+  	+ Altura: float
+ 	 + PressaoAlta: boolean
+ 	 + Diabetes: boolean
+ 	 + ... // Outros dados relacionados a dieta
+}
+
+class Sistema {
+  + cadastrarUsuario(usuario: Usuario): void
+  + solicitarDadosNutricionais(usuario: Usuario): void
+  + solicitarDadosFisiologicos(usuario: Usuario): void
+  + gerarTreino(usuario: Usuario): Treino
+  + gerarDieta(usuario: Usuario): Dieta
+}
+
+
+class oferta{
+  + mostrarOfertasDieta(usuario: Usuario): ListaOfertas
+  + ajustarItemDieta(usuario: Usuario, substituicao: SubstituicaoAlimentar): void
+
+}
+
+
+class SubstituicaoAlimentar {
+  + itemOriginal: String
+  + opcoesSubstituicao: List<String>
+}
+class profissional{
++profissional
++area
+}
+
+Usuario – treino 
+Usuario – dieta 
+treino – Sistema : optou por treino
+dieta – Sistema : optou por dieta
+Sistema – oferta
+Sistema – SubstituicaoAlimentar
+Sistema – profissional 
+@enduml
+
+```
 ### 2.2.2. Fluxos dos casos de uso
 
 Atores:

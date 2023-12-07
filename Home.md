@@ -156,10 +156,12 @@ Em planejamento.
 
 ### 2.2.1. Diagramas de casos de uso
 
-![imagem_2023-11-23_195851138](https://github.com/emanoeliisotton/Shapeco/assets/105565673/22fe4eef-02a7-441e-8a92-bdb8435e6234)
+![imagem_2023-11-23_195851138]()
 ```
 actor Usuário
 actor Sistema
+actor Estabelecimento
+
   Usuário -- (Acessar o aplicativo)
   Usuário -- (Criar conta ou realizar login)
   Usuário -- (Preencher dados básicos)
@@ -167,85 +169,21 @@ actor Sistema
   Usuário -- (Escolher opção desejada)
   Usuário -- (Preencher dados específicos)
   Sistema -- (Gerar plano, dieta e comparações de preços ou ambos)
+  Estabelecimento -- (Fornece ofertas dos produtos)
+
   top to bottom direction
   (Criar conta ou realizar login) ..> (Acessar o aplicativo) : <include>
   (Preencher dados básicos) ..> (Criar conta ou realizar login) : <include>
- (Preencher dados específicos) ..> (Escolher opção desejada) : <include>  
+  (Preencher dados específicos) ..> (Escolher opção desejada) : <include>  
   (Escolher opção desejada) ..> (Preencher dados básicos) : <include>
   (Escolher opção desejada) ..> (Fornecer opções de treino, dieta ou ambos) : <include>
   (Gerar plano, dieta e comparações de preços ou ambos) ..> (Preencher dados específicos) : <include>
   (Gerar plano, dieta e comparações de preços ou ambos) ..> (Escolher opção desejada) : <include>
+  (Gerar plano, dieta e comparações de preços ou ambos) ..> (Fornece ofertas dos produtos) 
 
 }
 ```
-![imagem_2023-11-23_202029623](https://github.com/emanoeliisotton/Shapeco/assets/105565673/bcb1de49-07c2-4336-a5b2-6dab268d86b7)
-```
-@startuml
-class Usuario {
-  + Nome: String
-  + Sobrenome: String
-  + Idade: int
-  + Email: String
-  + NumeroTelefone: String
-  + Endereco: String
-  + Senha: String
-  }
 
-
-
-class treino{
-  + Peso: float
-  + Altura: float
- 	  + LimitacoesFisicas: String
-  + ProblemasCardiacos: boolean
-  + ProblemasRespiratorios: boolean
-  + ModalidadeTreino: String
- 	  + ... // Outros dados relacionados a treinos
-}
-class dieta{
-+ Alergias: String
- 	 + Peso: float
-  	+ Altura: float
- 	 + PressaoAlta: boolean
- 	 + Diabetes: boolean
- 	 + ... // Outros dados relacionados a dieta
-}
-
-class Sistema {
-  + cadastrarUsuario(usuario: Usuario): void
-  + solicitarDadosNutricionais(usuario: Usuario): void
-  + solicitarDadosFisiologicos(usuario: Usuario): void
-  + gerarTreino(usuario: Usuario): Treino
-  + gerarDieta(usuario: Usuario): Dieta
-}
-
-
-class oferta{
-  + mostrarOfertasDieta(usuario: Usuario): ListaOfertas
-  + ajustarItemDieta(usuario: Usuario, substituicao: SubstituicaoAlimentar): void
-
-}
-
-
-class SubstituicaoAlimentar {
-  + itemOriginal: String
-  + opcoesSubstituicao: List<String>
-}
-class profissional{
-+profissional
-+area
-}
-
-Usuario – treino 
-Usuario – dieta 
-treino – Sistema : optou por treino
-dieta – Sistema : optou por dieta
-Sistema – oferta
-Sistema – SubstituicaoAlimentar
-Sistema – profissional 
-@enduml
-
-```
 ### 2.2.2. Fluxos dos casos de uso
 
 Atores:
@@ -330,6 +268,90 @@ Referências (funções básicas): R1.11
 ## 2.4. Objetos/Classes
 
 ### 2.4.1. Modelo Conceitual
+
+![imagem_2023-11-23_202029623]()
+
+```
+@startuml
+
+!theme carbon-gray
+!define BACKGROUND_COLOR white
+skinparam backgroundColor BACKGROUND_COLOR
+
+class usuario {
+  + nome: String
+  + sobrenome: String
+  + idade: int
+  + email: String
+  + numeroTelefone: String
+  + endereco: String
+  + senha: String
+ }
+
+class treino{
+  + peso: float
+  + altura: float
+  + limitacoesFisicas: String
+  + problemasCardiacos: boolean
+  + problemasRespiratorios: boolean
+  + modalidadeTreino: String
+  + ... // Outros dados relacionados a treinos
+}
+
+class dieta{
+  + alergias: String
+  + peso: float
+  + altura: float
+  + pressaoAlta: boolean
+  + diabetes: boolean
+  + ... // Outros dados relacionados a dieta
+}
+
+class sistema{
+  + cadastrarUsuario(usuario: Usuario): void
+  + solicitarDadosNutricionais(usuario: Usuario): void
+  + solicitarDadosFisiologicos(usuario: Usuario): void
+  + gerarTreino(usuario: Usuario): Treino
+  + gerarDieta(usuario: Usuario): Dieta
+}
+
+
+class oferta{
+  + mostrarOfertasDieta(usuario: Usuario): ListaOfertas
+  + ajustarItemDieta(usuario: Usuario, substituicao: SubstituicaoAlimentar): void
+}
+
+
+class substituicaoAlimentar {
+  + itemOriginal: String
+  + opcoesSubstituicao: List<String>
+}
+
+class profissional{
+  + profissional: String
+  + area: String
+  + crm: Int
+}
+
+class estabelecimentos{
+   + nome: String
+   + endereço: String
+   + produto: List<String>
+   + precoProduto: List<Float>
+}
+
+
+usuario – treino 
+usuario – dieta 
+treino – sistema : optou por treino
+dieta – sistema : optou por dieta
+sistema – oferta
+sistema – substituicaoAlimentar
+sistema – profissional 
+estabelecimentos – oferta: disponibiliza ofertas
+@enduml
+
+```
 
 ### 2.4.2. DSS – Diagramas de Sequência do Sistema
 

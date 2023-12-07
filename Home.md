@@ -156,7 +156,7 @@ Em planejamento.
 
 ### 2.2.1. Diagramas de casos de uso
 
-![imagem_2023-11-23_195851138]()
+![imagem_2023-11-23_195851138](https://github.com/emanoeliisotton/Shapeco/blob/main/useCaseShapeco.png)
 ```
 actor Usuário
 actor Sistema

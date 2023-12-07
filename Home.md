@@ -12,6 +12,7 @@
 
  Jorge Gabriel S. Lima
 
+*** 
 
 # 1. Introdução:
 
@@ -136,10 +137,32 @@ Como haverá um perfil de usuário, o qual será utilizado para fazer login e ac
 Ainda neste tópico, também haverá restrições e protocolos a serem seguidos quanto às informações de pessoas jurídicas (supermercados, atacados e fruteiras), as quais farão parte da função de dieta, disponibilizando-nos APIs para integração dos itens e valores, que obrigatoriamente precisarão de confidencialidade, seguindo os processos de compliance.
 Por fim, o APP não será capaz de discernir quais respostas são verdadeiras ou não de um usuário quanto ao questionário, bem como qualquer indivíduo poderá criar uma conta, desde que possua um endereço de e-mail que não esteja em uso dentro da plataforma, podendo ocasionar em usuários indisplicentes, que podem criar perfis totalmente fictícios, havendo uma verificação de Captcha, para que não seja possível utilizar robôs para criar perfis falsos.
 
-
 ## 1.9. Hipóteses de trabalho
 
 Aplicação apenas em ambientes de dispositivos móveis que utilizam IOS ou Android.
+
+# 1.10. Requisitos específicos
+
+## 1.10.1. Interfaces externas
+
+### 1.10.1.1. Visão geral
+
+Tipos de interface, relatórios, gráficos, dashboards.
+Descreve-se aqui, de forma detalhada, todas as entradas e saídas do produto.
+
+### 1.10.1.2. Requisitos para interfaces gráficas de usuário
+
+Mockups e wireframes.
+Sugere-se, no caso de interfaces gráficas, a inclusão dos seguintes elementos:
+a. Um esboço do layout gráfico sugerido para a interface.
+b. Uma descrição dos relacionamentos com outras interfaces.
+c. Um diagrama de estados/atividades, caso necessário para melhor entender-se o
+comportamento requerido da interface.
+d. Uma lista dos campos de dados da interface.
+e. Uma lista dos comandos da interface.
+f. BPM.
+
+***
 
 # 2. Requisitos específicos
 
@@ -358,22 +381,29 @@ estabelecimentos – oferta: disponibiliza ofertas
 ### 2.4.3. Contratos (das Operações do DSS)
 
 ### 2.4.4. Classes de Implementação
+***
 
 # 3. Análise de UCP
 
-# 4. Referências
+***
+
+# 4. Concepção da ideia
+![Apresentação 1_ Concepção da ideia (2)](https://github.com/emanoeliisotton/Shapeco/assets/133797327/6f78545c-13ea-4287-8775-98a45e21b52f)
+
+***
+
+# 5. Matriz CSD 
+![Apresentação 2_ Matriz CSD](https://github.com/emanoeliisotton/Shapeco/assets/133797327/8df82c92-7a2e-441a-944b-9b349a42a612)
+
+***
+
+# 6. BPMN
+![BPMN](https://github.com/emanoeliisotton/Shapeco/assets/133797327/04a8e466-cac8-4952-aaa9-fd181f497ca4)
+
+***
+
+# 7. Referências
 
 IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.
 IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes — Requirements engineering.
-
-# 5. Concepção da ideia
-![Apresentação 1_ Concepção da ideia (2)](https://github.com/emanoeliisotton/Shapeco/assets/133797327/6f78545c-13ea-4287-8775-98a45e21b52f)
-
-# 6. Matriz CSD 
-![Apresentação 2_ Matriz CSD](https://github.com/emanoeliisotton/Shapeco/assets/133797327/8df82c92-7a2e-441a-944b-9b349a42a612)
-
-# 7. BPMN
-![BPMN](https://github.com/emanoeliisotton/Shapeco/assets/133797327/04a8e466-cac8-4952-aaa9-fd181f497ca4)
-
-![LOGO](https://github.com/emanoeliisotton/Shapeco/blob/main/Apresenta%C3%A7%C3%A3o%201_%20Concep%C3%A7%C3%A3o%20da%20ideia.png)
 

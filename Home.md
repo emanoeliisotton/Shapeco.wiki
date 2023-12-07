@@ -269,7 +269,7 @@ Referências (funções básicas): R1.11
 
 ### 2.4.1. Modelo Conceitual
 
-![imagem_2023-11-23_202029623]()
+![imagem_2023-11-23_202029623](https://github.com/emanoeliisotton/Shapeco/blob/main/modDominioShapeco.png)
 
 ```
 @startuml

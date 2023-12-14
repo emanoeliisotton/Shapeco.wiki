@@ -389,7 +389,7 @@ estabelecimentos – oferta: disponibiliza ofertas
 
 # 4. Diagrama de Atividades
 
-![Diagrama](https://github.com/emanoeliisotton/Shapeco/blob/main/Diagrama%20de%20Atividades.png)
+![Diagrama](https://github.com/emanoeliisotton/Shapeco/blob/main/Diagrama%20de%20atividade.jpg)
 
 ***
 

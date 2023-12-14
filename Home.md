@@ -387,17 +387,23 @@ estabelecimentos – oferta: disponibiliza ofertas
 
 ***
 
-# 4. Concepção da ideia
+# 4. Diagrama de Atividades
+
+![Diagrama](https://github.com/emanoeliisotton/Shapeco/blob/main/Diagrama%20de%20Atividades.png)
+
+***
+
+# 5. Concepção da ideia
 ![Apresentação 1_ Concepção da ideia (2)](https://github.com/emanoeliisotton/Shapeco/assets/133797327/6f78545c-13ea-4287-8775-98a45e21b52f)
 
 ***
 
-# 5. Matriz CSD 
+# 6. Matriz CSD 
 ![Apresentação 2_ Matriz CSD](https://github.com/emanoeliisotton/Shapeco/assets/133797327/8df82c92-7a2e-441a-944b-9b349a42a612)
 
 ***
 
-# 6. BPMN
+# 7. BPMN
 ![BPMN](https://github.com/emanoeliisotton/Shapeco/assets/133797327/04a8e466-cac8-4952-aaa9-fd181f497ca4)
 
 ***
